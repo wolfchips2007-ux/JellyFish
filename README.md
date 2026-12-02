@@ -1,4 +1,5 @@
 °•🪸🪼⁠〰°•🪼 🪼2D game project developed using Unity and C#🪼 🪼°•🪸🪼⁠〰°•
+
 Art : The current visual design is temporary. I'm not fully satisfied with the initial art direction, so I plan to redesign the game's theme and visual assets in a future update.
 I drew inspiration from the game Flappy Bird.
 🪼🫧
